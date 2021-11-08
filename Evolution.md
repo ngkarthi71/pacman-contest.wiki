@@ -1,26 +1,33 @@
 # Evolution of the approach
 
-You can include screenshots of precompetition results and animated gifs, to showcase the evolution of your agents.
+You can include screenshots of pre competition results and animated gifs, to showcase the evolution of your agents.
 
-## My First Agent - Approach Foo
+## My First Agent - Heuristic Approach using A* Algorithm
 ----
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+The first agent is designed by using Heuristics ( A* Algorithm). Initially, fewer strategies were implemented, which lead made the Pacman perform poorly. Strategies like, go in the opposite direction of the enemy but just go somewhere were changed to treat the enemy and its nearby area as wall and recompute the path made the attack better and better.  
+
+## My Second Agent - Monte Carlo Tree Search
+----
+
+The Defence agent was picking up the random moves, instead of the defined ones. So it was moving around in the complete layout. The chances of catching the opponent was quite less. The Defence agent was improved and the number of random choices picked were negligible. 
 
 ### Demo
+![First Approach] (https://github.com/varsha6319/Bag_files/blob/master/preliminary.gif)
 
-![Demo 1](images/demo1.gif)
+### Demo
+![Final Approach](https://github.com/varsha6319/Bag_files/blob/master/final.gif)
 
-#### Competition results: Position - 4/5 | Percentile - 80%
+#### Competition results: Position - 9/20 | Taken on : 18 Oct | Defeated - staff_team_medium
 
-![Demo 1](images/standing1.png)
+![Screenshot Score](https://github.com/prabhatks12/prabhatks12.github.io/blob/master/images/Screenshot%20(113).png)
 
 #### Strategy summary
 
 | Pros | Cons |
 |-----------------|:-------------|
-| First body part | Second cell  |
-| Second line     | foo          |
+| The number of wins increased, with the current strategy  | The computational complexity increased  |
+
 ----
 ## My Third Agent - Approximate Q-Learning Approach
 ----

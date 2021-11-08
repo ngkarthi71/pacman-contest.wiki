@@ -1,5 +1,7 @@
 # RMIT COSC1125/1127 AI Pacman Contest Project
 
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/4oMPCV6RDx0/0.jpg)](https://www.youtube.com/watch?v=4oMPCV6RDx0&feature=youtu.be)
+
 ## Table of contents
 
 1. [Home and Introduction]()
@@ -29,7 +31,17 @@
 * Karthi Narendrababu Geetha - s3835901@student.rmit.edu.au - 3835901
 
 ## How to run
+```
+Commands:
 
+// to run against a baseline 
+    - python capture.py -r myTeam.py -b baselineTeam 
+    - python capture.py -r myTeam.py
+
+// to run against another team
+    - python capture.py -r myTeam.py -b baselineTeam 
+
+```
 
 
 ## Help Section
